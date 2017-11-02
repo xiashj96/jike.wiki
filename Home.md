@@ -5,32 +5,3 @@
 Git是Linus开发的分布式版本控制系统，Github是一个为使用Git的开源项目提供hosting服务的网站。  
 我建议别用命令行的git，直接用Github的[桌面客户端](https://desktop.github.com)。  
 如果是刚开始使用，建议阅读[Github Help](https://help.github.com)和Github Desktop的[用户指南](https://help.github.com/desktop/guides)。
-
-# 学习资源
-## Python和爬虫
-书籍：
-1.  [Learn Python the hard way](http://python.swaroopch.com)很适合学过C语言的入门者。
-2.  [Automate the Boring Stuff with Python](http://automatetheboringstuff.com)的第十一章详细讲解了爬虫，前面的章节也很适合入门Python。
-3.  [Dive into Python](http://www.diveintopython3.net)这本讲的内容稍微高级一点。
-
-工具：
-1.  [Beautiful Soup](http://www.crummy.com/software/BeautifulSoup)
-2.  [Scrapy](http://scrapy.org)
-
-## 数据库
-<http://www.cs186berkeley.net/>  
-<http://web.stanford.edu/class/cs145/>
-
-## web development
-<http://web.stanford.edu/class/cs142/index.html>
-<http://web.stanford.edu/class/cs193x/>
-<http://callbackjs.me/>
-
-## 数据可视化
-<https://magrawala.github.io/cs448b-fa17/>
-<http://www.cs171.org/2017/index.html>
-<http://dataviz.media.mit.edu/>
-<https://cn.udacity.com/course/data-visualization-and-d3js--ud507>
-
-## MongoDB
-[Coursera上的Introduction to MongoDB](https://www.coursera.org/learn/introduction-mongodb) 这个比较重要
