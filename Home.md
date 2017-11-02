@@ -34,10 +34,3 @@ Git是Linus开发的分布式版本控制系统，Github是一个为使用Git的
 
 ## MongoDB
 [Coursera上的Introduction to MongoDB](https://www.coursera.org/learn/introduction-mongodb) 这个比较重要
-
-# 可以参考的网站
-[class central](https://www.class-central.com) 我本来以为只有这一个和我们的想法类似，但还是太年轻（捂脸）  
-[JMOOC](https://www.jmooc.jp) 一个专门收集日本MOOC的网站  
-[MOOC List](https://www.mooc-list.com) 搜索功能很不错，界面太丑  
-[果壳MOOC学院](http://mooc.guokr.com)  
-看来我们要好好做可视化和用户添加功能……
