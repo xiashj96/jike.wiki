@@ -54,21 +54,3 @@ Git是Linus开发的分布式版本控制系统，Github是一个为使用Git的
 [MOOC List](https://www.mooc-list.com) 搜索功能很不错，界面太丑  
 [果壳MOOC学院](http://mooc.guokr.com)  
 看来我们要好好做可视化和用户添加功能……
-
-# 课程平台一览
-[edX](https://www.edx.org/)  
-[Coursera](https://www.coursera.org/)  
-[学堂在线](https://www.xuetangx.com/)  
-[MIT Opencourseware](https://ocw.mit.edu/index.htm) 很多宝藏  
-[Udacity](https://cn.udacity.com/) 专注编程技能  
-[kadenze](https://www.kadenze.com/) 艺术与科技的交叉点  
-[FutureLearn](https://www.futurelearn.com/) 英国  
-[国立清华大学开放式课程](http://ocw.nthu.edu.tw/ocw/index.php?page=about)  
-[国立交通大学开放课程](http://ocw.nctu.edu.tw/index.php)  
-[台大开放式课程](http://ocw.aca.ntu.edu.tw/ntu-ocw/)  
-[gacco](http://gacco.org/) 日本  
-[Stanford Lagunita](https://lagunita.stanford.edu/courses) Stanford自己又搞了一个平台  
-[万门大学](https://www.wanmen.org/)童哲搞的万门大学还是不错的  
-欢迎继续添加
-
-#
